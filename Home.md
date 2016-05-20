@@ -10,7 +10,7 @@ Double Barrel Shot Gun (DBSG) - ????<br>
 Barrel Launcher - A bomb launcher, Who knew explosive barrels could bounce?<br>
 Plasma Bomb - Spray your foes with delicious plasma<br>
 BFB - Pack the blast of the BFG into a Barrel<br>
-Blackhole Bomb - WUB WUB WUB WUB<br>
+Blackhole Bomb - WUB WUB WUB WUB
 
 ================================================================<br>
 Title                   : BrutalBomber<br>
@@ -21,7 +21,6 @@ Web Page          : http://barrelsofboom.space<br>
 
 ================================================================
 <br>
-
 * Play Information *
 <br>
 Episode and Level #     : ANY<br>
