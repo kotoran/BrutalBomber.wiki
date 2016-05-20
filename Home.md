@@ -1,4 +1,4 @@
-BrutalBomber is a Doom / Zandronum modification of Brutal Doom, an existing Mod for Doom. The mod was created by Andrew Ajemian was the prototype for the later Barrels of Boom game built on Unreal Engine. To learn more about Barrels of Boom visit http://www.barrelsofboom.space.
+BrutalBomber is a Doom / Zandronum modification of Brutal Doom, an existing Mod for Doom. The mod was created by Andrew Ajemian. It was the prototype for the later Barrels of Boom game built on Unreal Engine. To learn more about Barrels of Boom visit http://www.barrelsofboom.space.
 <br><br>
 BrutalBomber's core features are a comic mixture of Brutal Doom and Bomberman, allowing the player to utilize Barrels to blow their foes away.
 <br><br>
@@ -49,3 +49,7 @@ All custom scripting that Kudo Kotoran created is distributed under the terms of
 Public License (GPL):<br>
 http://www.gnu.org/copyleft/<br>
 All other content is property of its original owners, and subject to whatever license they left it under.
+<br>
+* Special Thanks:
+<br>
+* Jeremy Hoffman
