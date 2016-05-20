@@ -52,4 +52,4 @@ All other content is property of its original owners, and subject to whatever li
 <br>
 * Special Thanks:
 <br>
-* Jeremy Hoffman
+Jeremy Hoffman
