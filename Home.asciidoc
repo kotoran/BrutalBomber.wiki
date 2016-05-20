@@ -1,0 +1,51 @@
+BrutalBomber is a Doom / Zandronum modification of Brutal Doom, an existing Mod for Doom. The mod was created by Andrew Ajemian was the prototype for the later Barrels of Boom game built on Unreal Engine. To learn more about Barrels of Boom visit http://www.barrelsofboom.space.
+
+BrutalBomber's core features are a comic mixture of Brutal Doom and Bomberman, allowing the player to utilize Barrels to blow their foes away.
+
+Bombs in BrutalBomber include:
+
+Nostalgia bomb - a traditional cross shaped explosion
+Standard bomb - a powerful bomb, don't melt your face
+Double Barrel Shot Gun (DBSG) - ????
+Barrel Launcher - A bomb launcher, Who knew explosive barrels could bounce?
+Plasma Bomb - Spray your foes with delicious plasma
+BFB - Pack the blast of the BFG into a Barrel
+Blackhole Bomb - WUB WUB WUB WUB
+
+================================================================
+Title                   : BrutalBomber
+Filename                : BrutalBomber_V20 - 3-7-2016.pk3
+Author                  : Andrew Ajemian, Built on BrutalDoom base by SGMKIV
+Date:                   : 5/20/2016
+Web Page          : http://barrelsofboom.space
+
+================================================================
+
+
+* Play Information *
+
+Episode and Level #     : ANY
+Single Player           : Yes
+Cooperative 2-4 Player  : Yes
+Deathmatch 2-4 Player   : Yes
+Difficulty Settings     : Yes
+New Sounds              : No
+New Graphics            : No
+New Music               : No
+New Scripts             : Yes
+Demos Replaced          : None
+
+
+* Construction *
+
+Base                    : Brutal Doom, Project Brutality for Black Hole sounds / Visuals
+Editors   used          : Slade 3111
+Scripting used          : Zdoom Decorate for Zandronum target
+
+
+* Copyright / Permissions *
+
+All custom scripting that Kudo Kotoran created is distributed under the terms of the GNU General
+Public License (GPL):
+http://www.gnu.org/copyleft/
+All other content is property of its original owners, and subject to whatever license they left it under.
